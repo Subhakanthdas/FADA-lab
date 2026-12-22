@@ -1,0 +1,38 @@
+[
+    {
+        "id": "1",
+        "name": "Das",
+        "marks": [
+            86,
+            92,
+            95
+        ],
+        "total": 273,
+        "grade": "A",
+        "city": "Hyderabad"
+    },
+    {
+        "id": "2",
+        "name": "Anish",
+        "marks": [
+            75,
+            70,
+            91
+        ],
+        "total": 236,
+        "grade": "B",
+        "city": "Warangal"
+    },
+    {
+        "id": "3",
+        "name": "Gouse",
+        "marks": [
+            84,
+            79,
+            80
+        ],
+        "total": 243,
+        "grade": "A",
+        "city": "Karimnagar"
+    }
+]
